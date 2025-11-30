@@ -1,0 +1,11 @@
+const btn = document.getElementById("btn");
+const text = document.getElementById("text");
+
+btn.addEventListener("click", () => {
+  const hidden = text.classList.contains("hidden");
+  if (hidden) {
+    text.classList.remove("hidden");
+  } else {
+    text.classList.add("hidden");
+  }
+});
